@@ -4,14 +4,26 @@
 
 Fieldwork is a small, responsive starting point for Classic storefront development on Etalva. Fork or clone it, replace the markup and styles in your editor, and preview it with an isolated test catalog.
 
-## Quick start
+## Install the Etalva CLI first
 
-1. Install Node.js 22 or later and create a [developer account and store](https://developer.etalva.com/stores).
-2. Create a CLI key for that store. Keep it outside this directory.
-3. Run these commands from your clone, replacing the sample hostname with yours. Paste the key at the hidden prompt.
+**The [Etalva CLI](https://github.com/etalva/cli#install) is required to develop your own theme with this starter.** It checks your theme files, previews changes as you edit and packages the finished theme for a merchant.
+
+Install [Node.js 22 or later](https://nodejs.org/en/download), then run these commands in your terminal to install the CLI and check its version.
 
 ```sh
 npm install -g https://developer.etalva.com/cli/etalva-cli.tgz
+etalva --version
+```
+
+Use version 0.5.0 or later for this starter’s Classic hooks and theme packaging.
+
+## Quick start
+
+1. Fork or clone this repository and open its directory in your terminal.
+2. Create a [developer account and store](https://developer.etalva.com/stores). Generate a CLI key for that store and keep it outside the theme directory.
+3. Replace the sample hostname below with yours. Run the commands and paste your key at the hidden prompt.
+
+```sh
 etalva theme check
 etalva theme dev --store dev-0123456789abcdef-alex.etalva.com
 ```
