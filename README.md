@@ -1,3 +1,5 @@
+[![Etalva Skeleton Theme for Classic storefronts. The Fieldwork preview shows how the homepage template renders a product headline and description.](docs/assets/etalva-skeleton-theme.png)](https://developer.etalva.com/themes)
+
 # Etalva Skeleton Theme
 
 Fieldwork is a small, responsive starting point for Classic storefront development on Etalva. Fork or clone it, replace the markup and styles in your editor, and preview it with an isolated test catalog.
