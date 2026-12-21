@@ -14,7 +14,9 @@ etalva theme check
 etalva theme dev --store dev-0123456789abcdef-alex.etalva.com
 ```
 
-Open the preview URL, edit a template and save. Stop watching with Ctrl+C. Run `etalva theme push --store YOUR_HOST` to save a restorable version in the development store. For a fresh copy without Git, run `etalva theme init my-shop` from a parent directory.
+Open the private localhost URL, edit a template and save. Stop watching with Ctrl+C. Run `etalva theme push --store YOUR_HOST` to save a restorable version in the development store. For a fresh copy without Git, run `etalva theme init my-shop` from a parent directory.
+
+Each store starts with 18 products and four collections. Use `etalva theme preview --store YOUR_HOST` to view it locally without uploading anything. To let a reviewer see the current theme and catalog, run `etalva theme share --store YOUR_HOST` in another terminal and share the temporary HTTPS link. Ctrl+C closes the tunnel. If disconnected, the link expires within 15 seconds of the last heartbeat.
 
 ## Files
 
